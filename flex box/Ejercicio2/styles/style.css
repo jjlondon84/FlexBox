@@ -1,0 +1,44 @@
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    padding: 40px;
+    background-color: #ffffff;
+}
+
+.menu-container {
+    width: 350px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 4px;}
+
+
+.menu-item {
+    background-color: #e6e6e6;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+}
+
+
+.menu-text {
+    font-size: 15px;
+    color: #000000;
+}
+
+
+.menu-btn {
+    background-color: #ffffff; 
+    color: #000000; 
+    text-decoration: none; 
+    padding: 6px 12px;
+    font-size: 14px;
+}

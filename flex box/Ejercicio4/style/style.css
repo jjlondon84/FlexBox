@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* El contenedor principal ocupa el 100% del alto de la pantalla (100vh) */
+.contenedor {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.header {
+    background-color: #f4f4f4;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* El contenido principal usa flex: 1 para ocupar todo el espacio restante entre el header y el footer */
+.contenido-principal {
+    display: flex;
+    flex: 1;
+}
+
+.columna-izquierda {
+    background-color: #cccccc;
+    width: 25%; /* Ancho de la columna izquierda */
+    padding: 20px;
+}
+
+.columna-centro {
+    background-color: #a6a6a6;
+    width: 50%; /* La columna central es más ancha */
+    padding: 20px;
+}
+
+.columna-centro h2 {
+    margin-bottom: 15px;
+}
+
+.columna-derecha {
+    background-color: #cccccc;
+    width: 25%; /* Ancho de la columna derecha */
+    padding: 20px;
+}
+
+.footer {
+    background-color: #f4f4f4;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.1em;
+}
